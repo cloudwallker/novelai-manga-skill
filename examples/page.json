@@ -1,0 +1,58 @@
+{
+  "title": "Paper Flight",
+  "reading_order": "ltr",
+  "pages": [
+    {
+      "layout": "custom",
+      "page_size": [1200, 680],
+      "expected_panels": 3,
+      "panels": [
+        {
+          "source": "frames/dusk.png",
+          "polygon": [[0, 0], [590, 0], [466, 300], [0, 300]],
+          "protect_boxes": [[160, 104, 368, 243]]
+        },
+        {
+          "source": "frames/wind.png",
+          "polygon": [[604, 0], [1200, 0], [1200, 300], [480, 300]],
+          "protect_boxes": [[280, 88, 603, 229]]
+        },
+        {
+          "source": "frames/coast.png",
+          "box": [0, 314, 1200, 680],
+          "protect_boxes": [[860, 55, 1040, 332]]
+        }
+      ],
+      "lettering": [
+        {
+          "panel": 1,
+          "kind": "caption",
+          "box": [20, 20, 234, 80],
+          "text": "夜色降临。",
+          "size": 32,
+          "stroke": 0,
+          "balloon_fill": "#fff8df"
+        },
+        {
+          "panel": 2,
+          "kind": "sfx",
+          "box": [139, 135, 266, 241],
+          "text": "嗖",
+          "size": 61,
+          "stroke": 3,
+          "color": "#172343",
+          "stroke_color": "#fff8df"
+        },
+        {
+          "panel": 3,
+          "kind": "caption",
+          "box": [26, 269, 421, 339],
+          "text": "海的那边，灯亮了。",
+          "size": 34,
+          "stroke": 0,
+          "balloon_fill": "#fff8df"
+        }
+      ]
+    }
+  ]
+}

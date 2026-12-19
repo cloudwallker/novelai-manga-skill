@@ -1,0 +1,32 @@
+# Artwork, settings and export records
+output/
+artwork/
+private/
+examples/frames/
+local/
+*.local.json
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.ttf
+*.ttc
+*.otf
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/preview.png
+
+# Tools and caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

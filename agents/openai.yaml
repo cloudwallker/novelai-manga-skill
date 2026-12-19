@@ -1,0 +1,4 @@
+interface:
+  display_name: "NovelAI 漫画分镜与合成"
+  short_description: "规划镜头与翻页节奏，用已有图合成漫画、排中文气泡并核对两版成页"
+  default_prompt: "使用 $novelai-manga 根据我提供的分镜和图片排版。先核对读序与素材，标出不能遮挡的区域，再试排、嵌字并导出无嵌字版和嵌字版。"

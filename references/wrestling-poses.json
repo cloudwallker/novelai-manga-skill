@@ -1,0 +1,371 @@
+{
+  "poses": [
+    {
+      "id": "S01",
+      "group": "争位",
+      "name": "对峙",
+      "en": "Face-off",
+      "aliases": [
+        "开场",
+        "试探",
+        "standoff"
+      ],
+      "key": "两人间隔一臂，视线相接。",
+      "before": "两人从各自一侧入画。",
+      "a": "画面左侧，前脚踏入光区。",
+      "b": "画面右侧，肩线朝向 A。",
+      "camera": "平视全景，脚和两侧边线同时入画。",
+      "after": "缩小两人间的空隙，交代谁先动。",
+      "prompt": "Wide two-shot, eye contact across an open strip of canvas."
+    },
+    {
+      "id": "S02",
+      "group": "争位",
+      "name": "绕背",
+      "en": "Go-behind",
+      "aliases": [
+        "转到身后",
+        "背后争位",
+        "go behind"
+      ],
+      "key": "A 与 B 由错身变为同向。",
+      "before": "B 的肩线已越过 A。",
+      "a": "出现在 B 背后，双臂环在腰际。",
+      "b": "面向原来前进的一侧，回头看向 A。",
+      "camera": "斜后方中全景，错开两张脸和腰间的手。",
+      "after": "下一格保留前后关系，直到双方分开或换位。",
+      "prompt": "Rear three-quarter view, A behind B, both facing the same way, linked hands visible."
+    },
+    {
+      "id": "S03",
+      "group": "争位",
+      "name": "交叉步换位",
+      "en": "Circling",
+      "aliases": [
+        "绕场",
+        "换位"
+      ],
+      "key": "脚印与角柱能解释左右位置的变化。",
+      "before": "两人原本正面相对。",
+      "a": "沿外弧跨入近景。",
+      "b": "退向画面深处，仍望向 A。",
+      "camera": "轻俯视，背景保留同一根角柱。",
+      "after": "回到平视，按新位置安排双方朝向。",
+      "prompt": "High angle, two wrestlers circling a shared center, corner post in view."
+    },
+    {
+      "id": "H01",
+      "group": "站立",
+      "name": "闪避",
+      "en": "Duck under",
+      "aliases": [
+        "落空",
+        "闪身",
+        "躲闪",
+        "duck-under"
+      ],
+      "key": "手臂和头顶之间留有清楚的空隙。",
+      "before": "B 向前，A 在其行进线上。",
+      "a": "低身闪过，面部仍可见。",
+      "b": "伸出的手臂落空，肩膀掠过 A。",
+      "camera": "侧面中景，保留臂端和两人的肩线。",
+      "after": "B 继续向前，A 留在其后侧。",
+      "prompt": "Side view, A ducking beneath an outstretched arm, clear gap above the head."
+    },
+    {
+      "id": "H02",
+      "group": "站立",
+      "name": "肩撞",
+      "en": "Shoulder block",
+      "aliases": [
+        "撞肩",
+        "肩部碰撞"
+      ],
+      "key": "肩与胸前的接触点清楚，脚下仍有支撑。",
+      "before": "两人之间只剩一步距离。",
+      "a": "肩部在画面中央，身体前倾。",
+      "b": "上身略向后偏，一脚仍贴地。",
+      "camera": "侧面全身，接触点放在亮背景上。",
+      "after": "用步幅或身体倾角说明碰撞后的位移。",
+      "prompt": "Profile two-shot, shoulders meeting, planted feet visible against the mat."
+    },
+    {
+      "id": "H03",
+      "group": "站立",
+      "name": "双臂相抵",
+      "en": "Lock-up",
+      "aliases": [
+        "锁臂争位",
+        "手臂相抵",
+        "tie up"
+      ],
+      "key": "两人的手和肩分别可辨。",
+      "before": "双方抬手接近。",
+      "a": "一侧肩膀略低，脚尖朝向 B。",
+      "b": "重心压向前脚，双臂与 A 相抵。",
+      "camera": "略低于胸口的中景，避开前臂遮脸。",
+      "after": "下一格交代接触是保持、松开还是转移。",
+      "prompt": "Medium two-shot, interlocked arms in the center, both faces readable."
+    },
+    {
+      "id": "T01",
+      "group": "摔投",
+      "name": "德式后桥",
+      "en": "German suplex",
+      "aliases": [
+        "德式背摔",
+        "德式拱桥",
+        "后桥摔"
+      ],
+      "key": "拱形轮廓与着垫位置在同一格内。",
+      "before": "A 在 B 身后，腰间接触已交代。",
+      "a": "背部形成弧线，双脚仍在垫面。",
+      "b": "双肩接近垫面，双腿在弧线上方。",
+      "camera": "横向侧景，画全两人和垫面，保留上方空间。",
+      "after": "再用低机位看清肩部与垫面的关系，是否压制由剧情决定。",
+      "prompt": "Wide profile of a bridging suplex, curved silhouettes, mat line below both wrestlers."
+    },
+    {
+      "id": "T02",
+      "group": "摔投",
+      "name": "过肩摔",
+      "en": "Shoulder throw",
+      "aliases": [
+        "过肩投",
+        "投技"
+      ],
+      "key": "B 的身体轮廓越过 A 的肩线。",
+      "before": "两人已近身，画面能看出前后站位。",
+      "a": "前倾位于画面下半部。",
+      "b": "腿离开垫面，躯干在 A 的肩线上方。",
+      "camera": "斜侧面全景，给翻转一侧留空。",
+      "after": "下一格以垫面上的影子定位落点。",
+      "prompt": "Three-quarter wide shot, B passing over A’s shoulder, open space ahead."
+    },
+    {
+      "id": "T03",
+      "group": "摔投",
+      "name": "侧摔",
+      "en": "Side slam",
+      "aliases": [
+        "侧向摔投",
+        "横摔"
+      ],
+      "key": "B 横向离地，落点与运动方向一致。",
+      "before": "两人从面对面变成侧向接触。",
+      "a": "身体偏向画面一侧，一膝靠近垫面。",
+      "b": "躯干近乎水平，背下仍留一线空隙。",
+      "camera": "低角度横格，把两人和投影一起收入。",
+      "after": "用近景交代落地后的手臂与肩部位置。",
+      "prompt": "Low side view, horizontal torso above a cast shadow, open canvas to one side."
+    },
+    {
+      "id": "F01",
+      "group": "腾空与绳角",
+      "name": "绳边回弹",
+      "en": "Rope rebound",
+      "aliases": [
+        "弹绳",
+        "反弹"
+      ],
+      "key": "绳索的弧度标明折返点。",
+      "before": "A 退到边绳，B 留在中央。",
+      "a": "后背贴绳，双脚仍朝擂台中央。",
+      "b": "站在回弹方向上，目光跟随 A。",
+      "camera": "略俯视横格，边绳与两人同框。",
+      "after": "绳索恢复原线，A 与边绳的距离拉开。",
+      "prompt": "Wide ring view, bowed ropes behind A, B waiting near the center."
+    },
+    {
+      "id": "F02",
+      "group": "腾空与绳角",
+      "name": "角柱蓄势",
+      "en": "Corner perch",
+      "aliases": [
+        "登角",
+        "绳角",
+        "角柱"
+      ],
+      "key": "高处人物和下方目标同时可见。",
+      "before": "A 已在绳角，B 在场内。",
+      "a": "半蹲在高处，身体朝向 B。",
+      "b": "抬头望向角柱。",
+      "camera": "从 B 肩后仰拍，保留角柱顶端。",
+      "after": "下一格延续由高到低的对角线。",
+      "prompt": "Over-the-shoulder view from below, A silhouetted on the corner pad."
+    },
+    {
+      "id": "F03",
+      "group": "腾空与绳角",
+      "name": "飞身横扑",
+      "en": "Flying crossbody",
+      "aliases": [
+        "飞扑",
+        "空中横扑",
+        "crossbody"
+      ],
+      "key": "两脚与垫面之间的空隙能证明腾空。",
+      "before": "A 在高处或已离开前一处支点。",
+      "a": "身体展开，横向飞过画面。",
+      "b": "留在对角线下端，脸朝向 A。",
+      "camera": "侧面大格，保留起点、落点和离地高度。",
+      "after": "先看清相遇还是擦过，再画落地。",
+      "prompt": "Diagonal wide shot, A airborne across the ring, B looking up, visible floor below."
+    },
+    {
+      "id": "G01",
+      "group": "压制与解围",
+      "name": "横压",
+      "en": "Lateral press",
+      "aliases": [
+        "压制",
+        "盖压",
+        "pinfall"
+      ],
+      "key": "B 的肩线与垫面接触关系可见。",
+      "before": "B 已仰卧，A 靠近身侧。",
+      "a": "横向覆盖在 B 躯干上方。",
+      "b": "一侧肩线在近景，另一侧轮廓可追踪。",
+      "camera": "贴垫斜拍，给读秒手势留边。",
+      "after": "按剧情接裁判手势或肩部状态变化。",
+      "prompt": "Mat-level view, lateral press, shoulders visible with room for the referee."
+    },
+    {
+      "id": "G02",
+      "group": "压制与解围",
+      "name": "抬肩解围",
+      "en": "Kick-out",
+      "aliases": [
+        "抬肩",
+        "挣脱压制",
+        "kickout"
+      ],
+      "key": "一侧肩下露出能看见的空隙。",
+      "before": "B 双肩贴垫，A 正在压制。",
+      "a": "上身随 B 的偏移略微抬起。",
+      "b": "靠镜头的一侧肩膀离垫。",
+      "camera": "沿用上一格低机位，近景保留肩下空隙。",
+      "after": "按既定规则交代裁判反应，勿自行判定胜负。",
+      "prompt": "Tight mat-level view, one shoulder lifting into a sliver of light."
+    },
+    {
+      "id": "G03",
+      "group": "压制与解围",
+      "name": "翻身分开",
+      "en": "Roll apart",
+      "aliases": [
+        "脱离",
+        "分离",
+        "分开"
+      ],
+      "key": "两人之间重新露出一段空垫。",
+      "before": "压制的接触已松动。",
+      "a": "在一侧单膝着地，视线转回 B。",
+      "b": "向另一侧侧卧，手掌落在垫面。",
+      "camera": "高位全景，重新交代站位和最近的边绳。",
+      "after": "借各自的朝向接下一回合或停顿。",
+      "prompt": "High wide shot, opponents separated by a clear stretch of mat."
+    },
+    {
+      "id": "L01",
+      "group": "牵制",
+      "name": "腕部牵制",
+      "en": "Wrist control",
+      "aliases": [
+        "控腕",
+        "抓腕",
+        "wristlock"
+      ],
+      "key": "明确哪只手属于谁。",
+      "before": "双方在近距离接触。",
+      "a": "一只手与 B 的手腕相接。",
+      "b": "被牵住的前臂与肩膀仍在同一视野。",
+      "camera": "过肩近景，保留从肘部到手指的完整轮廓。",
+      "after": "同一只手延续到下一格，松开时给出可见变化。",
+      "prompt": "Close view of wrist contact, two forearms traceable back to their owners."
+    },
+    {
+      "id": "L02",
+      "group": "牵制",
+      "name": "地面牵制",
+      "en": "Ground control",
+      "aliases": [
+        "地面控制",
+        "跪姿牵制"
+      ],
+      "key": "一人较高，一人较低，轮廓互不遮蔽。",
+      "before": "双方已经落到垫面。",
+      "a": "跪在 B 的一侧，肩膀朝向 B。",
+      "b": "侧卧靠近边绳，视线移向场边。",
+      "camera": "俯视中全景，交代手与边绳的距离。",
+      "after": "如剧情需要触绳，下一格保持边绳在同侧。",
+      "prompt": "High oblique view, one kneeling figure beside a grounded opponent, rope nearby."
+    },
+    {
+      "id": "L03",
+      "group": "牵制",
+      "name": "触绳",
+      "en": "Rope break",
+      "aliases": [
+        "摸绳",
+        "绳边解围"
+      ],
+      "key": "指尖与边绳接触，绳的位置可辨。",
+      "before": "B 与边绳的距离已缩短。",
+      "a": "留在背景，保持上一格的相对位置。",
+      "b": "手指搭在最下方的边绳上。",
+      "camera": "顺着前臂拍到手和绳，留一点垫面作参照。",
+      "after": "是否停止牵制取决于本场规则和给定剧情。",
+      "prompt": "Foreground fingers on the bottom rope, opponent visible in the background."
+    }
+  ],
+  "sequences": [
+    {
+      "title": "从闪避到后桥",
+      "steps": [
+        [
+          "H01",
+          "B 的手臂落空，肩线越过 A。"
+        ],
+        [
+          "S02",
+          "A 转到 B 身后，画清腰间接触。"
+        ],
+        [
+          "T01",
+          "横向大格保留拱形与着垫位置。"
+        ]
+      ]
+    },
+    {
+      "title": "压制被打断",
+      "steps": [
+        [
+          "G01",
+          "低机位交代双肩和垫面。"
+        ],
+        [
+          "G02",
+          "保持机位，露出肩下空隙。"
+        ],
+        [
+          "G03",
+          "拉远，看清两人分开的距离。"
+        ]
+      ]
+    },
+    {
+      "title": "绳边的视线",
+      "steps": [
+        [
+          "L02",
+          "先给出 B 与边绳的距离。"
+        ],
+        [
+          "L03",
+          "沿手臂方向切到指尖触绳。"
+        ]
+      ]
+    }
+  ]
+}
