@@ -55,3 +55,7 @@ python -m unittest discover -s tests -v
 To revise selected pages, add `--pages 2,4-6` to the render command. To export a single version, use `--only clean` or `--only lettered`. The preview and demo text can vary with the installed font.
 
 Keep source artwork and local plans in `artwork/`. Each batch’s `records/` includes source paths, original text and a replay plan. Review the rendered images separately before sharing them. The default output and artwork directories are ignored by Git.
+
+## Keep panel sources separate
+
+`python scripts/check_pages.py page1.json page2.json` reports an error if an output page shares a file with a panel, free layer or lettering source in any supplied record. It checks file identity in either order, including hard links on filesystems that expose file IDs. The audit only reads files.

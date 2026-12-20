@@ -55,3 +55,7 @@ python -m unittest discover -s tests -v
 只改部分页面时，在排版命令后加 `--pages 2,4-6`。只要一版时用 `--only clean` 或 `--only lettered`。字体不同会影响示例的字形和占位。
 
 建议将个人素材和方案放在 `artwork/`。每个批次的 `records/` 包含本地源图路径、原文和可复跑方案。分享前单独检查成品图。默认输出目录和素材目录已加入 Git 忽略规则。
+
+## 分开保存原图与成页
+
+`python scripts/check_pages.py page1.json page2.json` 会检查所给记录中的成页与分格原图、自由图层、独立字层是否指向同一文件。无论记录顺序如何，共用文件都会报错。文件系统提供文件 ID 时也能识别硬链接。核验过程只读。

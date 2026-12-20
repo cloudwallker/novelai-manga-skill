@@ -63,6 +63,7 @@ class Audit:
         self.errors = self.warnings = self.count = 0
         self.pages, self.sources, self.outputs = set(), {}, {}
         self.margin = margin
+        self.source_files = {}
 
     def error(self, at, message):
         self.errors += 1
@@ -78,7 +79,12 @@ class Audit:
         try:
             file = root / path
             with file.open("rb") as stream:
+                stat = file.stat()
+                identity = (stat.st_dev, stat.st_ino) if stat.st_ino else file.resolve()
                 if source:
+                    if identity in self.outputs:
+                        self.error(at, f"与 {self.outputs[identity]} 共用成页文件，请保留独立原图")
+                    self.source_files.setdefault(identity, at)
                     actual = hashlib.sha256()
                     for block in iter(lambda: stream.read(1 << 20), b""):
                         actual.update(block)
@@ -90,11 +96,11 @@ class Audit:
                     self.sources.setdefault(key, at)
                     stream.seek(0)
                 else:
-                    stat = file.stat()
-                    key = (stat.st_dev, stat.st_ino) if stat.st_ino else file.resolve()
-                    if key in self.outputs:
-                        self.error(at, f"与 {self.outputs[key]} 指向同一成页文件")
-                    self.outputs.setdefault(key, at)
+                    if identity in self.source_files:
+                        self.error(at, f"与 {self.source_files[identity]} 共用原图文件，请另存成页")
+                    if identity in self.outputs:
+                        self.error(at, f"与 {self.outputs[identity]} 指向同一成页文件")
+                    self.outputs.setdefault(identity, at)
                 with Image.open(stream) as pic:
                     pic.load()
                     if list(pic.size) != size:

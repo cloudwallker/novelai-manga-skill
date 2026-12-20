@@ -30,6 +30,28 @@ class Pages(unittest.TestCase):
         spec.write_text(json.dumps({"reading_order": order, "pages": [page]}), encoding="utf-8")
         return run(spec, strict=True, output_dir=self.out, **options)
 
+    def test_output_cannot_alias_source_in_either_order(self):
+        import hashlib
+        import os
+        from check_pages import Audit
+
+        path = self.root / "p0.png"
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        for source_first in (True, False):
+            audit = Audit()
+            audit.image("first", self.root, path.name, [64, 64], digest, source=source_first)
+            audit.image("second", self.root, path.name, [64, 64], digest, source=not source_first)
+            self.assertEqual(audit.errors, 1)
+        alias = self.root / "alias.png"
+        try:
+            os.link(path, alias)
+        except OSError:
+            self.skipTest("This volume does not support hard links")
+        audit = Audit()
+        audit.image("page", self.root, alias.name, [64, 64])
+        audit.image("panel", self.root, path.name, [64, 64], digest, source=True)
+        self.assertEqual(audit.errors, 1)
+
     def test_presets(self):
         presets = layouts()
         self.assertEqual(len({x["id"] for x in presets}), 44)
